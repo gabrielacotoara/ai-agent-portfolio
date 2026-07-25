@@ -27,7 +27,7 @@ collect traveler preferences, recommend suitable options, and qualify inquiries
 before transferring them to a travel consultant.
 
 - Industry: Travel and tourism
-- Languages: English and Romanian
+- Languages: All
 - View case study: [Travel Agent Case Study](travel-agency-agent/case-study.md)
 
 ## Core Skills
