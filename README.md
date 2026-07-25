@@ -39,3 +39,9 @@ before transferring them to a travel consultant.
 - Lead qualification workflows
 - Multilingual AI: English and Romanian
 - No-code and low-code implementation
+ai-agent-portfolio/
+├── README.md
+└── assets/
+    ├── ai-agent-portfolio-banner.png
+    ├── nexa-superagent-cover.png
+    └── travel-agency-agent-cover.png
