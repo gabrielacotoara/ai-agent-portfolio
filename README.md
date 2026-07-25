@@ -18,6 +18,7 @@ recommends services, shares prompt guidance, and qualifies potential clients.
 - Use case: Website management and lead qualification
 - Live demo: https://www.gabrielacotoara.com
 - View case study: [NEXA Case Study](nexa-website-superagent/case-study.md)
+<img width="1536" height="1024" alt="slide 3" src="https://github.com/user-attachments/assets/036c7a1a-9363-4285-99e2-6af485d38a34" />
 
 ### AI Agent for Travel Agencies
 Status: Prototype
