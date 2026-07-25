@@ -29,6 +29,7 @@ before transferring them to a travel consultant.
 - Industry: Travel and tourism
 - Languages: All
 - View case study: [Travel Agent Case Study](travel-agency-agent/case-study.md)
+<img width="1774" height="887" alt="travel-agency-agent-cover" src="https://github.com/user-attachments/assets/98a37f1e-a780-4e88-80dd-1d0a577d7794" />
 
 ## Core Skills
 
@@ -39,9 +40,4 @@ before transferring them to a travel consultant.
 - Lead qualification workflows
 - Multilingual AI: English and Romanian
 - No-code and low-code implementation
-ai-agent-portfolio/
-├── README.md
-└── assets/
-    ├── ai-agent-portfolio-banner.png
-    ├── nexa-superagent-cover.png
-    └── travel-agency-agent-cover.png
+ 
