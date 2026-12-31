@@ -42,3 +42,9 @@ before transferring them to a travel consultant.
 - Multilingual AI: English and Romanian
 - No-code and low-code implementation
  
+
+## LucrezRemote and MIRO
+
+[LucrezRemote](https://lucrezremote.net/) helps candidates based in Romania find international remote jobs. MIRO provides job matching, CV feedback and interview practice in Romanian and English.
+
+[Read the MIRO case study](lucrezremote/case-study.md)
